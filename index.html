@@ -38,17 +38,17 @@
             background: linear-gradient(135deg, #fff 0%, #FFE4E1 50%, #FFF8F0 100%);
         }
         .glass-effect {
-            backdrop-filter: blur(20px);
-            background: rgba(255, 255, 255, 0.92);
-            box-shadow: 0 25px 45px rgba(0,0,0,0.1);
+            backdrop-filter: blur(15px);
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
         }
         .glow-gold {
-            box-shadow: 0 0 30px rgba(244, 196, 48, 0.4);
+            box-shadow: 0 0 25px rgba(244, 196, 48, 0.3);
         }
         .scroll-reveal {
             opacity: 0;
-            transform: translateY(50px);
-            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
         }
         .scroll-reveal.revealed {
             opacity: 1;
@@ -58,143 +58,143 @@
             position: fixed;
             width: 60px;
             height: 60px;
-            bottom: 40px;
-            right: 40px;
-            background: linear-gradient(45deg, #25D366, #128C7E);
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
             color: white;
-            border-radius: 50px;
-            text-align: center;
-            font-size: 30px;
-            box-shadow: 2px 2px 20px rgba(37, 211, 102, 0.5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
             z-index: 1000;
-            transition: all 0.3s ease;
+            transition: 0.3s;
         }
         .whatsapp-float:hover {
             transform: scale(1.1);
-            box-shadow: 2px 2px 30px rgba(37, 211, 102, 0.7);
         }
     </style>
 </head>
-<body class="font-poppins bg-gradient-to-br from-cream to-elegant-peach/50 overflow-x-hidden">
+<body class="font-poppins bg-cream overflow-x-hidden text-gray-800">
 
     <a href="https://wa.me/923138065947?text=Assalam%20o%20Alaikum!%20Main%20Jannat%20Whitening%20Cream%20order%20karna%20chahta%20hoon%20(1500%20PKR)%20✨" 
-       class="whatsapp-float flex items-center justify-center" target="_blank">
+       class="whatsapp-float" target="_blank">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <header class="fixed top-0 w-full z-50 glass-effect">
+    <header class="fixed top-0 w-full z-50 glass-effect border-b border-gray-100">
         <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 bg-gradient-to-r from-soft-gold to-dark-gold rounded-xl flex items-center justify-center glow-gold">
-                    <i class="fas fa-spa text-white text-lg"></i>
-                </div>
-                <span class="text-2xl font-cinzel font-bold text-gray-800">Jannat</span>
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-spa text-dark-gold text-2xl"></i>
+                <span class="text-2xl font-cinzel font-bold text-gray-900 tracking-wider">JANNAT</span>
             </div>
-            <div class="hidden md:flex items-center space-x-8">
-                <a href="#benefits" class="text-gray-700 hover:text-soft-gold font-medium">Benefits</a>
-                <a href="#results" class="text-gray-700 hover:text-soft-gold font-medium">Results</a>
-                <a href="#testimonials" class="text-gray-700 hover:text-soft-gold font-medium">Reviews</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#benefits" class="hover:text-dark-gold transition">Benefits</a>
+                <a href="#results" class="hover:text-dark-gold transition">Results</a>
+                <a href="#testimonials" class="hover:text-dark-gold transition">Reviews</a>
             </div>
-            <a href="https://wa.me/923133160958" class="bg-gradient-to-r from-soft-gold to-dark-gold text-white px-6 py-2 rounded-lg font-semibold glow-gold">
+            <a href="https://wa.me/923138065947" class="bg-dark-gold text-white px-6 py-2 rounded-full font-bold shadow-md hover:bg-black transition">
                 Buy Now 1500 PKR
             </a>
         </nav>
     </header>
 
-    <section class="min-h-screen hero-bg flex items-center pt-24 pb-12 px-6 scroll-reveal">
+    <section id="home" class="min-h-screen hero-bg flex items-center pt-24 px-6 scroll-reveal">
         <div class="container mx-auto grid lg:grid-cols-2 gap-12 items-center">
-            <div class="space-y-8 text-center lg:text-left">
-                <div class="inline-block bg-soft-gold text-white px-4 py-2 rounded-full text-xs font-bold uppercase glow-gold animate-pulse-slow">
-                    ⭐ Guaranteed Results in 3 Days!
+            <div class="text-center lg:text-left space-y-6">
+                <div class="inline-block bg-soft-gold/20 text-dark-gold px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest border border-soft-gold/30 animate-pulse">
+                    ⭐ Results Guaranteed in 3 Days
                 </div>
                 <h1 class="text-5xl lg:text-7xl font-cinzel font-bold leading-tight text-gray-900">
-                    Jannat Whitening Cream:<br>
-                    <span class="text-dark-gold italic">Natural Glow</span>
+                    Natural Glow <br><span class="text-dark-gold">Without Side Effects</span>
                 </h1>
-                <p class="text-lg text-gray-700">
-                    Get rid of dark spots and uneven skin tone with our dermatologically tested formula. 100% real results guaranteed in just 72 hours.
+                <p class="text-lg text-gray-600 max-w-lg mx-auto lg:mx-0">
+                    Jannat Whitening Cream aapki skin ko detox karke dark spots aur pigmentation khatam karti hai. Sirf 72 ghanton mein farq mehsoos karein.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                    <a href="https://wa.me/923133160958" class="bg-green-600 text-white px-10 py-4 rounded-xl font-bold text-lg shadow-lg flex items-center justify-center space-x-2">
-                        <i class="fab fa-whatsapp"></i>
-                        <span>Order Now - 1500 PKR</span>
+                    <a href="https://wa.me/923138065947?text=Assalam%20o%20Alaikum!%20Main%20Jannat%20Whitening%20Cream%20order%20karna%20chahta%20hoon" 
+                       class="bg-green-600 text-white px-10 py-4 rounded-2xl font-bold flex items-center justify-center gap-3 shadow-lg hover:bg-green-700 transition">
+                        <i class="fab fa-whatsapp text-xl"></i> Order via WhatsApp
                     </a>
+                    <div class="bg-white px-6 py-4 rounded-2xl font-bold text-gray-800 shadow-sm border border-gray-100 flex items-center gap-2">
+                        <i class="fas fa-check-circle text-green-500"></i> 100% Organic Formula
+                    </div>
                 </div>
             </div>
+
             <div class="relative flex justify-center">
+                <div class="absolute inset-0 bg-dark-gold rounded-full blur-[100px] opacity-10"></div>
                 <img src="https://images.pexels.com/photos/3762871/pexels-photo-3762871.jpeg?auto=compress&cs=tinysrgb&w=800" 
-                     class="w-full max-w-sm rounded-3xl shadow-2xl glow-gold border-8 border-white animate-float">
-                <div class="absolute -top-4 -right-4 bg-red-500 text-white p-4 rounded-full font-bold shadow-xl">Best Seller</div>
+                     alt="Jannat Whitening Cream Jar" 
+                     class="relative z-10 w-full max-w-sm rounded-[40px] shadow-2xl border-4 border-white animate-float">
+                <div class="absolute -top-4 -right-4 bg-red-600 text-white px-6 py-3 rounded-2xl font-bold transform rotate-12 shadow-xl">
+                    1500 PKR
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="results" class="py-20 bg-white scroll-reveal">
+    <section id="results" class="py-24 bg-white scroll-reveal">
         <div class="container mx-auto px-6 text-center">
-            <h2 class="text-4xl font-cinzel font-bold mb-12 text-gray-800">Real Results in 3 Days</h2>
+            <h2 class="text-4xl font-cinzel font-bold mb-4">Visible Transformation</h2>
+            <p class="text-gray-500 mb-16">Sirf 3 din ke istemal ke baad ke nataij</p>
+            
             <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <div class="relative group">
-                    <img src="https://images.pexels.com/photos/3762466/pexels-photo-3762466.jpeg?auto=compress&cs=tinysrgb&w=600" class="rounded-3xl shadow-lg">
-                    <span class="absolute top-4 left-4 bg-black/50 text-white px-4 py-1 rounded-full text-sm">BEFORE</span>
+                <div class="relative overflow-hidden rounded-3xl shadow-lg border-2 border-gray-100">
+                    <img src="https://images.pexels.com/photos/3762466/pexels-photo-3762466.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-full h-80 object-cover">
+                    <div class="absolute top-4 left-4 bg-red-500 text-white px-4 py-1 rounded-full text-xs font-bold uppercase">Before</div>
                 </div>
-                <div class="relative group">
-                    <img src="https://images.pexels.com/photos/3762185/pexels-photo-3762185.jpeg?auto=compress&cs=tinysrgb&w=600" class="rounded-3xl shadow-lg">
-                    <span class="absolute top-4 left-4 bg-green-500 text-white px-4 py-1 rounded-full text-sm">AFTER</span>
+                <div class="relative overflow-hidden rounded-3xl shadow-lg border-2 border-gray-100">
+                    <img src="https://images.pexels.com/photos/3762185/pexels-photo-3762185.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-full h-80 object-cover">
+                    <div class="absolute top-4 left-4 bg-green-500 text-white px-4 py-1 rounded-full text-xs font-bold uppercase">After</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="testimonials" class="py-20 bg-elegant-peach/30 scroll-reveal">
+    <section id="testimonials" class="py-24 bg-elegant-peach/30 scroll-reveal">
         <div class="container mx-auto px-6">
-            <h2 class="text-4xl font-cinzel font-bold text-center mb-16 text-gray-800">What Pakistanis Are Saying</h2>
+            <h2 class="text-center text-4xl font-cinzel font-bold mb-16 tracking-wide">Customer Experiences</h2>
             <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-2xl shadow-md">
-                    <div class="flex items-center mb-4">
-                        <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=150" class="w-12 h-12 rounded-full mr-4">
-                        <div>
-                            <div class="font-bold">Ayesha Khan</div>
-                            <div class="text-soft-gold text-sm">★★★★★</div>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 italic">"Result bohot acha hai, 3 din mein hi skin saaf hona shuru ho gayi!"</p>
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition duration-500 border border-gray-50">
+                    <div class="flex text-soft-gold mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-600 italic mb-6">"Maine bohot creams use keen lekin Jannat Cream ka result sabse tez hai. Bilkul side effect nahi hua!"</p>
+                    <div class="font-bold">- Ayesha, Lahore</div>
                 </div>
-                <div class="bg-white p-8 rounded-2xl shadow-md">
-                    <div class="flex items-center mb-4">
-                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" class="w-12 h-12 rounded-full mr-4">
-                        <div>
-                            <div class="font-bold">Sana Malik</div>
-                            <div class="text-soft-gold text-sm">★★★★★</div>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 italic">"Price bhi munasib hai aur quality bohot premium hai. Highly recommend."</p>
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition duration-500 border border-gray-50">
+                    <div class="flex text-soft-gold mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-600 italic mb-6">"Dull skin ke liye best formula hai. Sirf 3 din mein glow aa gaya. 1500 mein ye bohot sasti hai!"</p>
+                    <div class="font-bold">- Sana, Karachi</div>
                 </div>
-                <div class="bg-white p-8 rounded-2xl shadow-md">
-                    <div class="flex items-center mb-4">
-                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" class="w-12 h-12 rounded-full mr-4">
-                        <div>
-                            <div class="font-bold">Maryam Ahmed</div>
-                            <div class="text-soft-gold text-sm">★★★★★</div>
-                        </div>
-                    </div>
-                    <p class="text-gray-600 italic">"Best whitening cream in Pakistan. Delivery bohot fast thi."</p>
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition duration-500 border border-gray-50">
+                    <div class="flex text-soft-gold mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-600 italic mb-6">"My pigmentation is gone! Truly amazing product for Pakistani weather. 100% recommended."</p>
+                    <div class="font-bold">- Maryam, Islamabad</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="bg-gray-900 text-white py-12">
-        <div class="container mx-auto px-6 text-center">
-            <p class="text-xl font-cinzel mb-4">Jannat Whitening Cream</p>
-            <p class="text-gray-400 mb-6">Contact: +92 313 3160958 | Lahore, Pakistan</p>
-            <div class="border-t border-gray-800 pt-8 text-sm opacity-50">
-                &copy; 2026 Jannat. Guaranteed 3-Day Transformation.
+    <footer class="bg-gray-900 text-white py-16 text-center">
+        <div class="container mx-auto px-6">
+            <div class="flex items-center justify-center space-x-2 mb-8">
+                <i class="fas fa-spa text-dark-gold text-3xl"></i>
+                <span class="text-3xl font-cinzel font-bold tracking-widest">JANNAT</span>
+            </div>
+            <p class="text-gray-400 max-w-sm mx-auto mb-8">Pakistan's most trusted skin whitening formula with organic ingredients.</p>
+            <div class="space-y-4 mb-8">
+                <div class="flex justify-center items-center gap-2"><i class="fas fa-phone text-dark-gold"></i> +92 313 8065947</div>
+                <div class="flex justify-center items-center gap-2"><i class="fas fa-map-marker-alt text-dark-gold"></i> Lahore, Pakistan</div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-gray-500 text-sm">
+                &copy; 2026 Jannat Beauty Care. All Rights Reserved.
             </div>
         </div>
     </footer>
 
     <script>
-        // Reveal animation on scroll
+        // Scroll Animation
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -205,5 +205,6 @@
 
         document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
     </script>
+
 </body>
 </html>
